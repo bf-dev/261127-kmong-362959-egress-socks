@@ -1,0 +1,6 @@
+.env*
+*.env
+# internal docs stay out of this public repo (customer data); mirrored in the private collector repo docs/egress-socks/
+NOTES.md
+DEPLOYMENT.md
+metadata.json
